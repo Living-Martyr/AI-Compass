@@ -1,0 +1,5 @@
+{
+  "name": "AI Compass",
+  "description": "An application that provides an auto-updating database of the latest AI tools across various categories and a daily feed of AI news, powered by Gemini.",
+  "requestFramePermissions": []
+}
